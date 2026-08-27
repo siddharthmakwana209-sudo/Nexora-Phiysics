@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Physics World</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background: #111;
+            color: white;
+            padding: 50px;
+        }
+
+        h1 {
+            color: cyan;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>⚡ Physics World</h1>
+    <p>Learn Physics Easily</p>
+    <h2>📚 Physics Formulas</h2>
+<p>Speed = Distance ÷ Time</p>
+<p>Force = Mass × Acceleration</p>
+<p>Work = Force × Distance</p>
+<h2>🧮 Speed Calculator</h2>
+
+<input id="d" placeholder="Distance">
+<input id="t" placeholder="Time">
+
+<button onclick="calc()">Calculate</button>
+
+<p id="ans"></p>
+
+<script>
+function calc() {
+    let d = Number(document.getElementById("d").value);
+    let t = Number(document.getElementById("t").value);
+
+    document.getElementById("ans").innerText =
+        "Speed = " + d / t + " m/s";
+}
+</script>
+
+</body>
+</html>
